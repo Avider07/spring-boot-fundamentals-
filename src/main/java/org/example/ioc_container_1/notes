@@ -1,0 +1,4 @@
+beans- beans are the objects that form the backbone of your application and are managed by the Spring IoC container. A bean is an object that is instantiated, assembled, and otherwise managed by a Spring IoC container. These beans are created with the configuration metadata that you supply to the container, for example, in the form of XML configuration or annotations.
+
+beans are nothing but just to avoid depedency injection and to avoid tight coupling , spring framwork provides a way to manage the beans and their dependencies through the ioc containers
+
